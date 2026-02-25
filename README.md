@@ -1,0 +1,2 @@
+# finsight
+AI COMPANY RESEARCHER
